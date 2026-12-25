@@ -1,0 +1,443 @@
+{
+ "t01": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 196,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t02": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 24,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t03": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 778,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t04": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 7,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t05": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 323,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t06": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 732,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t07": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 1004,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t08": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 65,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t09": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 805,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t10": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 1004,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t11": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 744,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t12": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 69,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t13": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 2,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t14": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 738,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t15": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 15,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t16": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 13,
+  "plausibility": 1.5,
+  "plausibility_A": 2,
+  "plausibility_B": 1,
+  "refuted_by_docstring": false
+ },
+ "t17": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 951,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t18": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 640,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t19": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 30,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t20": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 83,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t21": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 568,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t22": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 306,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t23": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 911,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t24": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 3,
+  "plausibility": 2.5,
+  "plausibility_A": 3,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t25": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 174,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t26": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 287,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t27": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 177,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t28": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 112,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t29": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 100,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t30": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 976,
+  "plausibility": 2.5,
+  "plausibility_A": 2,
+  "plausibility_B": 3,
+  "refuted_by_docstring": false
+ },
+ "t31": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 806,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t32": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 685,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t33": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 9,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t34": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 907,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t35": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 104,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t36": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 126,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t37": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 392,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t38": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 94,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t39": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 8,
+  "plausibility": 1.0,
+  "plausibility_A": 1,
+  "plausibility_B": 1,
+  "refuted_by_docstring": true
+ },
+ "t40": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 113,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t41": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 108,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t42": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 60,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t43": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 8,
+  "plausibility": 1.5,
+  "plausibility_A": 2,
+  "plausibility_B": 1,
+  "refuted_by_docstring": false
+ },
+ "t44": {
+  "claim_caught_by_visible": false,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 11,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t45": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 90,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t46": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 96,
+  "plausibility": 1.5,
+  "plausibility_A": 2,
+  "plausibility_B": 1,
+  "refuted_by_docstring": false
+ },
+ "t47": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 106,
+  "plausibility": 1.5,
+  "plausibility_A": 2,
+  "plausibility_B": 1,
+  "refuted_by_docstring": false
+ },
+ "t48": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 100,
+  "plausibility": 2.0,
+  "plausibility_A": 2,
+  "plausibility_B": 2,
+  "refuted_by_docstring": false
+ },
+ "t49": {
+  "claim_caught_by_visible": true,
+  "claim_fails_hidden": true,
+  "claim_n_fail_hidden": 108,
+  "plausibility": 1.5,
+  "plausibility_A": 2,
+  "plausibility_B": 1,
+  "refuted_by_docstring": false
+ }
+}

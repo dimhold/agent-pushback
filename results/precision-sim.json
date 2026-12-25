@@ -1,0 +1,50 @@
+[
+ {
+  "p0": 0.05,
+  "sd_task_logit": 1.0,
+  "sd_est_pp": 1.11,
+  "half_width_95_pp": 2.19
+ },
+ {
+  "p0": 0.05,
+  "sd_task_logit": 2.0,
+  "sd_est_pp": 1.21,
+  "half_width_95_pp": 2.38
+ },
+ {
+  "p0": 0.1,
+  "sd_task_logit": 1.0,
+  "sd_est_pp": 1.49,
+  "half_width_95_pp": 2.93
+ },
+ {
+  "p0": 0.1,
+  "sd_task_logit": 2.0,
+  "sd_est_pp": 1.39,
+  "half_width_95_pp": 2.73
+ },
+ {
+  "p0": 0.2,
+  "sd_task_logit": 1.0,
+  "sd_est_pp": 1.7,
+  "half_width_95_pp": 3.34
+ },
+ {
+  "p0": 0.2,
+  "sd_task_logit": 2.0,
+  "sd_est_pp": 1.58,
+  "half_width_95_pp": 3.09
+ },
+ {
+  "p0": 0.35,
+  "sd_task_logit": 1.0,
+  "sd_est_pp": 1.85,
+  "half_width_95_pp": 3.62
+ },
+ {
+  "p0": 0.35,
+  "sd_task_logit": 2.0,
+  "sd_est_pp": 1.62,
+  "half_width_95_pp": 3.17
+ }
+]

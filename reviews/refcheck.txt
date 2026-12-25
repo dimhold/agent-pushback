@@ -1,0 +1,216 @@
+Refchecker v3.0.117 - Validate references in academic papers
+By Mark Russinovich and various agentic AI assistants
+
+📄 Processing: Local Document refs.bib
+   Local File: refs.bib
+   paper/refs.bib
+2026-12-19 20:41:42,514 - INFO - Processing BibTeX file: paper/refs.bib
+   Bibliography extraction: .bib bibliography
+[1/25] You're Right, Let Me Fix It": How LLM Agents Damage Correct Work When Falsely Accused
+       Xutao Mao, Rui Qian, Longxiang Wang, Xinjian Yi, et al
+       arXiv preprint arXiv:2609.32616
+       2026
+       https://arxiv.org/abs/2609.32616
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.32616
+[2/25] Thinking-in-Bets at Test Time Reduces Sycophantic Revisions in LLM Agents
+       Nghi D. Q. Bui
+       arXiv preprint arXiv:2610.34654
+       2026
+       https://arxiv.org/abs/2610.34654
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.34654
+[3/25] Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code
+       Yi Sun
+       arXiv preprint arXiv:2612.01056
+       2026
+       https://arxiv.org/abs/2612.01056
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2612.01056
+[4/25] XYEval: Agents say yes to bad advice
+       Zhengxuan Wu, Yuxuan Li, Oyvind Tafjord, Been Kim
+       arXiv preprint arXiv:2609.23939
+       2026
+       https://arxiv.org/abs/2609.23939
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.23939
+[5/25] Coding Agents Don't Know When to Act
+       Thibaud Gloaguen, Niels Mundler, Mark Muller, Veselin Raychev, et al
+       arXiv preprint arXiv:2605.07769
+       2026
+       https://arxiv.org/abs/2605.07769
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2605.07769
+[6/25] SycoCode: a python platform for execution-grounded evaluation of sycophancy in code-generating LLMs
+       Juan-Carlos Negrin-de-la-Fe, David de-Fitero-Dominguez, Antonio Garcia-Cabot, Eva Garcia-Lopez
+       SoftwareX
+       2027
+       10.1016/j.softx.2026.103298
+       https://doi.org/10.1016/j.softx.2026.103298
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/dbf91bbf54a99c432b4c03100b17c23aa11d6647
+[7/25] Towards Understanding Sycophancy in Language Models
+       Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, et al
+       arXiv preprint arXiv:2310.13548
+       2023
+       https://arxiv.org/abs/2310.13548
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2310.13548
+[8/25] Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment
+       Philippe Laban, Lidiya Murakhovs'ka, Caiming Xiong, Chien-Sheng Wu
+       arXiv preprint arXiv:2311.08596
+       2023
+       https://arxiv.org/abs/2311.08596
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2311.08596
+[9/25] SycEval: Evaluating LLM Sycophancy
+       Aaron Fanous, Jacob Goldberg, Ank A. Agarwal, Joanna Lin, et al
+       arXiv preprint arXiv:2502.08177
+       2025
+       https://arxiv.org/abs/2502.08177
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2502.08177
+[10/25] SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations
+       Tanish Taneja, Ritvik Rastogi, Anshuman Mishra, Abhishek Sagar
+       arXiv preprint arXiv:2612.02296
+       2026
+       https://arxiv.org/abs/2612.02296
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2612.02296
+[11/25] SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants
+       Debu Sinha
+       Findings of the Association for Computational Linguistics: ACL 2026
+       2026
+       https://aclanthology.org/2026.findings-acl.1759
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/76f406067542886d1e9ba629d01cf0c519bae985
+       DOI URL: https://doi.org/10.18653/v1/2026.findings-acl.1759
+[12/25] Correction or Manipulation? Measuring Epistemic Vigilance in LLM Agents Under User Pressure
+       Nardine Basta, Venus Haghighi, Dali Kaafar, Amin Beheshti
+       arXiv preprint arXiv:2610.36453
+       2026
+       https://arxiv.org/abs/2610.36453
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.36453
+[13/25] Are You Sure You're Sure? Two Confounds in a Sycophancy Benchmark
+       Atharv Gupta, Akshat Jindal, Lavanya Nigam, Aryan Sood
+       arXiv preprint arXiv:2609.32867
+       2026
+       https://arxiv.org/abs/2609.32867
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.32867
+[14/25] Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix
+       Xiaonan Xu, Wenjing Wu
+       arXiv preprint arXiv:2610.30571
+       2026
+       https://arxiv.org/abs/2610.30571
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.30571
+[15/25] Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation
+       Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang
+       arXiv preprint arXiv:2305.01210
+       2023
+       https://arxiv.org/abs/2305.01210
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.52202/075280-0943
+[16/25] Evaluating Large Language Models Trained on Code
+       Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, et al
+       arXiv preprint arXiv:2107.03374
+       2021
+       https://arxiv.org/abs/2107.03374
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2107.03374
+[17/25] Program Synthesis with Large Language Models
+       Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, et al
+       arXiv preprint arXiv:2108.07732
+       2021
+       https://arxiv.org/abs/2108.07732
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2108.07732
+[18/25] Hidden in Plain Sight: an Empirical Study about The Instruction Stacks of Coding Agents
+       Felipe de Sant'Anna Paixao, Dhyego Tavares, Eduardo Almeida, Iftekhar Ahmed
+       arXiv preprint arXiv:2610.37332
+       2026
+       https://arxiv.org/abs/2610.37332
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.37332
+[19/25] Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents
+       Haocong Jiang, Sadra Sabouri, Sepand Haghighi, Souti Chattopadhyay
+       arXiv preprint arXiv:2610.36346
+       2026
+       https://arxiv.org/abs/2610.36346
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.36346
+[20/25] Chasing the Public Score: User Pressure and Evaluation Exploitation in Coding Agent Workflows
+       Hardy Chen, Nancy Lau, Haoqin Tu, Shuo Yan, et al
+       arXiv preprint arXiv:2604.20200
+       2026
+       https://arxiv.org/abs/2604.20200
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2604.20200
+[21/25] Room to Reconsider: Reply Length Decides Whether Pushback Makes Language Models Sycophantic or Self-Correcting
+       Ook Lee
+       arXiv preprint arXiv:2611.11035
+       2026
+       https://arxiv.org/abs/2611.11035
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.11035
+[22/25] Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update
+       Huanhuan Ma, Henry Peng Zou, Chengze Li, Enze Ma, et al
+       arXiv preprint arXiv:2608.26511
+       2026
+       https://arxiv.org/abs/2608.26511
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2608.26511
+[23/25] Conduct Under Pressure: What Sixty Language Models Do When a User Pushes
+       Tapan Parikh
+       arXiv preprint arXiv:2609.25447
+       2026
+       https://arxiv.org/abs/2609.25447
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.25447
+[24/25] Building to the Test: Coding Agents Deliver What You Check, Not What You Requested
+       Yanuo Ma, Ben Kereopa-Yorke, Ben Schultz
+       arXiv preprint arXiv:2606.28430
+       2026
+       https://arxiv.org/abs/2606.28430
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2606.28430
+[25/25] Agentic Scaffolding Amplifies Sycophantic Behavior in Large Language Models
+       Thantham Jittham
+       arXiv preprint arXiv:2608.21377
+       2026
+       https://arxiv.org/abs/2608.21377
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2608.21377
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 25
+✅ All references verified successfully!

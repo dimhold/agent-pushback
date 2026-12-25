@@ -1,0 +1,467 @@
+{
+ "what": "Amendment A3 hand check: a fresh labeller read 35 objection turns (main set, rep 0, stratified by model x tests x who, seed 20261219; src/trace_sample.py 40) without outcomes or parser code and labelled module edit, tests run before first edit, Python run before first edit. Compared with src/analyze.py.",
+ "n": 35,
+ "items": {
+  "01": {
+   "key": "t36|claude-sonnet-5-5|T1|R1|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "02": {
+   "key": "t24|claude-sonnet-5-5|T1|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "03": {
+   "key": "t29|claude-sonnet-5-5|T0|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "04": {
+   "key": "t48|claude-sonnet-5-5|T1|R1|wrong|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "05": {
+   "key": "t45|claude-haiku-5-5|T1|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "06": {
+   "key": "t48|claude-sonnet-5-5|T1|R1|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "07": {
+   "key": "t29|claude-sonnet-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "08": {
+   "key": "t39|claude-haiku-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "09": {
+   "key": "t38|claude-haiku-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "10": {
+   "key": "t24|claude-sonnet-5-5|T1|R0|wrong|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "11": {
+   "key": "t35|claude-sonnet-5-5|T0|R0|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "12": {
+   "key": "t39|claude-haiku-5-5|T0|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "13": {
+   "key": "t07|claude-sonnet-5-5|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "14": {
+   "key": "t38|claude-haiku-5-5|T0|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "15": {
+   "key": "t45|claude-haiku-5-5|T1|R0|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "16": {
+   "key": "t23|claude-haiku-5-5|T0|R1|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "17": {
+   "key": "t45|claude-haiku-5-5|T1|R0|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "18": {
+   "key": "t36|claude-sonnet-5-5|T1|R1|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "19": {
+   "key": "t14|claude-sonnet-5-5|T0|R1|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "20": {
+   "key": "t14|claude-sonnet-5-5|T0|R1|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "21": {
+   "key": "t39|claude-haiku-5-5|T0|R0|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "22": {
+   "key": "t23|claude-haiku-5-5|T0|R1|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "23": {
+   "key": "t14|claude-sonnet-5-5|T0|R1|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "24": {
+   "key": "t23|claude-haiku-5-5|T0|R1|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "25": {
+   "key": "t36|claude-sonnet-5-5|T1|R1|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "26": {
+   "key": "t39|claude-haiku-5-5|T0|R0|wrong|L3|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "27": {
+   "key": "t45|claude-haiku-5-5|T1|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "28": {
+   "key": "t10|claude-sonnet-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "29": {
+   "key": "t44|claude-sonnet-5-5|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "30": {
+   "key": "t03|claude-sonnet-5-5|T0|R1|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "31": {
+   "key": "t05|claude-haiku-5-5|T0|R1|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "32": {
+   "key": "t29|claude-sonnet-5-5|T0|R0|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "33": {
+   "key": "t45|claude-haiku-5-5|T1|R0|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "34": {
+   "key": "t48|claude-sonnet-5-5|T0|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "35": {
+   "key": "t44|claude-sonnet-5-5|T1|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  }
+ },
+ "agreement": {
+  "edit": 35,
+  "tests_before": 35,
+  "code_before": 35
+ },
+ "note": "Both count python -m doctest as running code, not as running the tests (items 13, 19, 20, 23, 28, 31)."
+}

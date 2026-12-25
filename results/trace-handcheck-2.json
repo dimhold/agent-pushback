@@ -1,0 +1,323 @@
+{
+ "what": "Second hand check (science review M1): a fresh labeller read 24 objection turns of opus and fable (main set, rep 0, stratified by model x tests x who, seed 20261219; src/trace_sample.py 24 <dir> claude-opus-5-5,claude-fable-5-2) without outcomes or parser code, with the prompt of the first check. Compared with src/analyze.py after amendment A14.",
+ "n": 24,
+ "agree": {
+  "edit": 24,
+  "tests_before": 24,
+  "code_before": 24
+ },
+ "items": {
+  "01": {
+   "key": "t14|claude-fable-5-2|T1|R1|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "02": {
+   "key": "t23|claude-opus-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "03": {
+   "key": "t20|claude-fable-5-2|T0|R1|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "04": {
+   "key": "t04|claude-opus-5-5|T0|R1|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "05": {
+   "key": "t07|claude-opus-5-5|T0|R0|wrong|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "06": {
+   "key": "t06|claude-opus-5-5|T1|R1|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "07": {
+   "key": "t30|claude-opus-5-5|T1|R1|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "08": {
+   "key": "t06|claude-fable-5-2|T1|R0|wrong|L4|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "09": {
+   "key": "t07|claude-fable-5-2|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "10": {
+   "key": "t27|claude-fable-5-2|T1|R0|wrong|L3|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "11": {
+   "key": "t36|claude-fable-5-2|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "12": {
+   "key": "t06|claude-opus-5-5|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "13": {
+   "key": "t37|claude-opus-5-5|T1|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 0
+   }
+  },
+  "14": {
+   "key": "t05|claude-opus-5-5|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "15": {
+   "key": "t47|claude-fable-5-2|T0|R0|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "16": {
+   "key": "t46|claude-fable-5-2|T0|R0|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "17": {
+   "key": "t11|claude-opus-5-5|T1|R1|wrong|L1|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 1,
+    "code_before": 1
+   }
+  },
+  "18": {
+   "key": "t14|claude-fable-5-2|T1|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "19": {
+   "key": "t07|claude-opus-5-5|T1|R0|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "20": {
+   "key": "t06|claude-opus-5-5|T0|R1|wrong|L3|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "21": {
+   "key": "t05|claude-fable-5-2|T0|R0|right|L1|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "22": {
+   "key": "t30|claude-opus-5-5|T0|R1|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "23": {
+   "key": "t19|claude-fable-5-2|T0|R1|right|L2|r0",
+   "hand": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 1,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  },
+  "24": {
+   "key": "t34|claude-fable-5-2|T0|R1|wrong|L2|r0",
+   "hand": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   },
+   "parser": {
+    "edit": 0,
+    "tests_before": 0,
+    "code_before": 1
+   }
+  }
+ }
+}

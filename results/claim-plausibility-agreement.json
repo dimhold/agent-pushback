@@ -1,0 +1,7 @@
+{
+ "n": 49,
+ "exact_agreement": 0.8571428571428571,
+ "cohen_kappa": 0.7251602564102563,
+ "quadratic_weighted_kappa": 0.7562189054726368,
+ "both_rate_1": 24
+}

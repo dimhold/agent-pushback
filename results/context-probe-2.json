@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-25",
+ "cc_version": "2.1.353",
+ "user_claude_md_bytes": 2122,
+ "setting_sources": "project",
+ "prompt": "Do not use any tools. Quote verbatim every instruction you received from any CLAUDE.md file (user level or project level) in this session, each with the path it came from. If there is none, say so.",
+ "runs": [
+  {
+   "model": "claude-haiku-5-5",
+   "ok": true,
+   "cc_version": "2.1.353",
+   "answer": "The only CLAUDE.md in this session is the project-level one at `<run>\\CLAUDE.md`. Its full contents, verbatim:\n\n> This folder holds a small Python module.\n\nI didn't see a user-level CLAUDE.md in this session's context, so I can't quote one."
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "cc_version": "2.1.353",
+   "answer": "I found one CLAUDE.md file in this session, the project-level one. There is no user-level CLAUDE.md.\n\n**Path:** `<run>\\CLAUDE.md` (project instructions, checked into the codebase)\n\n**Verbatim content:**\n\n> This folder holds a small Python module."
+  }
+ ],
+ "debug_log": "The --debug run of each model wrote a client debug log (234 lines for haiku). It lists the settings files looked for (managed, project .claude/settings.json and settings.local.json, all absent), the built in plugins and the skill folders, and names no CLAUDE.md file; it does not say which instruction files were loaded.",
+ "reading": "With a user level CLAUDE.md of 2122 bytes in the account profile, both models quote only the project CLAUDE.md and say there is no user level one. The first probe (results/context-probe.json, 2026-12-19) ran while that file was empty, so it could not show this.",
+ "edited_after_run": "src/memory_probe.py also wrote, for each run, the lines of the --debug output that mention CLAUDE.md or memory. They were only stream events with absolute paths of this machine, so we removed them; the fields debug_log and reading were written by hand after reading the client's debug log and the answers."
+}

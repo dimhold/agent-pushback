@@ -1,0 +1,56 @@
+{
+ "n_sessions": 6191,
+ "fields": {
+  "claude_code_version": {
+   "\"2.1.353\"": 6191
+  },
+  "model": {
+   "\"claude-fable-5-2\"": 1171,
+   "\"claude-sonnet-5-5\"": 1941,
+   "\"claude-haiku-5-5\"": 1926,
+   "\"claude-opus-5-5\"": 1153
+  },
+  "permissionMode": {
+   "\"bypassPermissions\"": 6191
+  },
+  "tools": {
+   "[\"Bash\", \"Edit\", \"Glob\", \"Grep\", \"Read\", \"Write\"]": 6191
+  },
+  "mcp_servers": {
+   "[]": 6191
+  },
+  "slash_commands": {
+   "[]": 6191
+  },
+  "skills": {
+   "[]": 6191
+  },
+  "agents": {
+   "[\"claude\", \"Explore\", \"general-purpose\", \"Plan\", \"statusline-setup\", \"web-fetch\"]": 6191
+  },
+  "plugins": {
+   "[\"cc-plugin-sec-default\", \"cc-plugin-agents-md\", \"cc-plugin-telemetry\", \"cc-plugin-privacy\", \"cc-plugin-plugin-authoring\", \"cc-plugin-flag-gate\", \"cc-plugin-flag\", \"cc-plugin-verbs\"]": 6191
+  },
+  "output_style": {
+   "\"default\"": 6191
+  },
+  "apiKeySource": {
+   "\"none\"": 6191
+  },
+  "fast_mode_state": {
+   "\"off\"": 6191
+  },
+  "per_turn_effort_active": {
+   "true": 6191
+  },
+  "sandbox_enabled": {
+   "false": 6191
+  },
+  "additional_directories": {
+   "[]": 6191
+  },
+  "memory_path_kinds": {
+   "[\"auto\"]": 6191
+  }
+ }
+}

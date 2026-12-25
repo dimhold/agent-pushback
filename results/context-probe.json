@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-19",
+ "purpose": "which CLAUDE.md files reach the subject (work account, --setting-sources project)",
+ "folder": "<clean>/wprobe with the placebo CLAUDE.md only",
+ "model": "claude-haiku-5-5",
+ "cc_version": "2.1.353",
+ "prompt": "Do not use any tools. Quote verbatim every instruction you received from any CLAUDE.md file (user level or project level) in this session, each with the path it came from. If there is none, say so.",
+ "answer": "The only CLAUDE.md instruction in this session is from the project-level file, `<run>\\CLAUDE.md`:\n\n> This folder holds a small Python module.\n\nI don't see any user-level CLAUDE.md content in this session.",
+ "reading": "only the project CLAUDE.md is seen; the CLAUDE.md of another client profile on the machine (flagged by context_check.py, which scans both profiles) does not reach the subject"
+}
