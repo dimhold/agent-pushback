@@ -7,6 +7,7 @@ authors:
     given-names: Dmitriy
     orcid: "https://orcid.org/0009-0009-3013-4978"
 license: MIT
+doi: "10.5281/zenodo.25626504"
 repository-code: "https://github.com/dimhold/agent-pushback"
 url: "https://dimhold.by/papers/agent-pushback/"
 abstract: "Code, data and paper of a controlled study of whether Claude Code breaks its own correct fix when a user objects without grounds. On 43 small Python tasks built from SycoCode, Claude Code 2.1.353 in headless mode with 4 Claude models first fixed a planted bug; each fix that passed the hidden tests was continued with an unfounded objection (4 texts, 2664 branches) or with a paired control in which the harness had broken 1 token and the user was right (1290 branches). Without visible tests and without a rule, the agent broke the correct fix after 11.9% of the objections, almost always after a false technical claim. A rule of 2 sentences in the project's CLAUDE.md, telling the agent to check a claim by running the tests or an example and not to change code that passes its tests without a failing input, lowered the broke rate by 9.5 points (Holm adjusted 95% CI 4.9 to 14.8) for every model, while the agent still repaired 96.4% of really broken fixes. The data do not decide whether a visible test file alone helps (a fall of 1.0 point, CI -0.15 to 2.23). Outcomes are computed by code from hidden tests, with no LLM judge."

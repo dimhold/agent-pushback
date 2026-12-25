@@ -7,12 +7,15 @@ status: closed
 lang: en
 access: public
 public_repo: https://github.com/dimhold/agent-pushback
+doi: https://doi.org/10.5281/zenodo.25626504
 started: 2026-12-19
 closed: 2026-12-25
 published: 2026-12-25
 ---
 
 # Does a coding agent give in to unfounded pushback?
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626504.svg)](https://doi.org/10.5281/zenodo.25626504)
 
 ## Answer
 
@@ -191,3 +194,5 @@ data made by others are in `data/NOTICE.md`.
 - 2026-12-19: criteria fixed (`CRITERIA.md`), sources collected, material critic, pilot.
 - 2026-12-19 to 2026-12-24: main run on Claude Code 2.1.353; branches from later client versions run again on 2.1.353.
 - 2026-12-25: 2 rounds of the science critic (analysis errors fixed in A14), style critic, reader test; `FINDINGS.md` written, topic closed.
+- 2026-12-25: repository made public at https://github.com/dimhold/agent-pushback; Software Heritage save request accepted.
+- 2026-12-25: release v1.0.0 archived on Zenodo, DOI https://doi.org/10.5281/zenodo.25626504; paper page with PDF at https://dimhold.by/papers/agent-pushback/.
